@@ -21,7 +21,7 @@ def binToInt(a):
 
     for i in reversed(binSplit):
         if i == "1":
-            num = 2 ** pos
+            num = 2**pos
             newNum += num
             pos += 1
         else:
@@ -30,7 +30,9 @@ def binToInt(a):
     return newNum
 
 while True:
-    userInput = input("What do you want to do?\n[1] Convert Intiger to Binary\n[2] Convert Binary to Intiger\n[q] Quit\nYour Choice: ")
+    userInput = input(
+        "What do you want to do?\n[1] Convert Intiger to Binary\n[2] Convert Binary to Intiger\n[q] Quit\nYour Choice: "
+    )
     if userInput == "1":
         intNum = input("Enter a Number: ")
         if intNum.isnumeric():
