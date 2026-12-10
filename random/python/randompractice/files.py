@@ -24,9 +24,15 @@ file = folder.joinpath("notes.txt")
 file.touch()
 
 with open("practice/notes.txt", "w") as fileText:
-    fileText.write("hello")
+    fileText.write("hello\n")
+
+with open("practice/notes.txt", "a") as fileText:
+    fileText.write("world\n")
+
+with open("practice/notes.txt", "a") as fileText:
+    fileText.write("bye")
 
 with open("practice/notes.txt", "r") as fileText:
-    contnet = fileText.read()
+    content = fileText.read()
 
-print(contnet)
+print(content)
