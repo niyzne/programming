@@ -33,6 +33,13 @@ with open("practice/notes.txt", "a") as fileText:
     fileText.write("bye")
 
 with open("practice/notes.txt", "r") as fileText:
-    content = fileText.read()
-
-print(content)
+    letter = "l"
+    totalLetterCountInAll = 0
+    amountOfLinesLetterIsIn = 0
+    for line in fileText:
+        if letter in line:
+            amountOfLinesLetterIsIn += 1
+        totalLetterCountInAll += line.count(letter)
+        print(line.strip())
+    print(totalLetterCountInAll)
+    print(amountOfLinesLetterIsIn)
