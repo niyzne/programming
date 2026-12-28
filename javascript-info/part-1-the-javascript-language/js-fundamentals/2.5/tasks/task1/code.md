@@ -1,4 +1,4 @@
-# String quotes
+# 1. String quotes
 
 What is the output of the script?
 

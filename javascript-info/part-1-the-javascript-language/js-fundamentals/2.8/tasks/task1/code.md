@@ -1,4 +1,4 @@
-# The postfix and prefix forms
+# 1. The postfix and prefix forms
 
 What are the final values of all variables a, b, c and d after the code below?
 

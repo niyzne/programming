@@ -1,4 +1,4 @@
-# What are the values of a and x after the code below?
+# 2. What are the values of a and x after the code below?
 
 ```js
 let a = 2;
