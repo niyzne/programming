@@ -6,4 +6,4 @@ while (i) {
 
 // 3
 // 2
-// 1
+// 1 <- last value, bc decreases by one after each round until reaches falsy number (0)
