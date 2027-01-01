@@ -24,3 +24,5 @@ class CreateCircle(Scene):
             square2.animate.set_fill(BLUE, opacity=0.5),
             square3.animate.set_fill(ORANGE, opacity=0.5)
         )
+
+# https://docs.manim.community/en/stable/tutorials/quickstart.html
