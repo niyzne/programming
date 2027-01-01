@@ -1,9 +1,8 @@
 from manim import *
 
-class Fading(Scene):
+class AnimatedBoundaryExample(Scene):
     def construct(self):
-        tex_in = Tex("Fade", "In").scale(3)
-        tex_out = Tex("Fade", "Out").scale(3)
-        self.play(FadeIn(tex_in, shift=DOWN, scale=0.66))
-        self.play(ReplacementTransform(tex_in, tex_out))
-        self.play(FadeOut(tex_out, shift=DOWN * 2, scale=1.5))
+        text = Text("67")
+        boundary = AnimatedBoundary(text, colors=[BLUE, YELLOW], cycle_rate=100)
+        self.add(text, boundary)
+        self.wait(2)
